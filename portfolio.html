@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abhinavin Koripella | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">Abhinavin Koripella</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home"           class="nav-link active">Home</a></li>
+      <li><a href="#about"          class="nav-link">About</a></li>
+      <li><a href="#skills"         class="nav-link">Skills</a></li>
+      <li><a href="#training"       class="nav-link">Training</a></li>
+      <li><a href="#projects"       class="nav-link">Projects</a></li>
+      <li><a href="#certifications" class="nav-link">Certifications</a></li>
+      <li><a href="#certificates"   class="nav-link">Certificates</a></li>
+      <li><a href="#achievements"   class="nav-link">Achievements</a></li>
+      <li><a href="#contact"        class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-sun" id="themeIcon"></i>
+      </button>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="grid-lines"></div>
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="hero-tag animate-in delay-1">
+          <span class="tag-dot"></span> Open to Internships &amp; Opportunities
+        </div>
+        <h1 class="hero-name animate-in delay-2">
+          <span class="name-line">Abhinavin</span>
+          <span class="name-line accent">Koripella</span>
+        </h1>
+        <div class="hero-roles animate-in delay-3">
+          <span class="role-prefix">Skilled in </span>
+          <span class="role-cycle" id="roleCycle">React &amp; Node.js</span>
+        </div>
+        <p class="hero-bio animate-in delay-4">
+          B.Tech CSE student at Lovely Professional University · Focused on building clean, responsive web applications · Oracle Certified · Java, JavaScript, PHP
+        </p>
+        <div class="hero-actions animate-in delay-5">
+          <a href="#projects" class="btn btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+          <a href="mailto:abhinavin123@gmail.com" class="btn btn-ghost">Get In Touch</a>
+          <a href="Abhinavin_Cv_Final_22.pdf" download="Abhinavin_Koripella_CV.pdf" class="btn btn-ghost"><i class="fas fa-download"></i> Download CV</a>
+        </div>
+        <div class="hero-socials animate-in delay-6">
+          <a href="https://www.linkedin.com/in/abhinavin" target="_blank" class="social-link" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/Abhinavin9"         target="_blank" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:abhinavin123@gmail.com"                         class="social-link" title="Email"><i class="fas fa-envelope"></i></a>
+          <a href="tel:+919063156156"                                     class="social-link" title="Call"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="hero-right animate-in delay-3">
+        <div class="hero-img-wrap">
+          <div class="hero-img-ring ring1"></div>
+          <div class="hero-img-ring ring2"></div>
+          <img src="profile image.jpeg" alt="Abhinavin Koripella" class="hero-img"/>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator"><span>Scroll</span><div class="scroll-line"></div></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-col reveal">
+          <div class="about-img-frame">
+            <img src="profile image.jpeg" alt="Abhinavin" class="about-img"/>
+            <div class="img-decor"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card"><span class="stat-number">2+</span><span class="stat-label">Projects</span></div>
+            <div class="stat-card"><span class="stat-number">5+</span><span class="stat-label">Certificates</span></div>
+            <div class="stat-card"><span class="stat-number">100%</span><span class="stat-label">Matric Score</span></div>
+          </div>
+        </div>
+        <div class="about-text-col reveal">
+          <h3 class="about-subtitle">Building impactful solutions, one commit at a time.</h3>
+          <p class="about-desc">I'm <strong>Abhinavin Koripella</strong>, a B.Tech Computer Science and Engineering student at Lovely Professional University, Phagwara. I focus on full-stack web development — building responsive, user-friendly applications using React, Node.js, Java, and PHP.</p>
+          <p class="about-desc">From fleet tracking platforms to conference management systems, I enjoy solving real-world problems through clean code. I hold an Oracle Data Platform Certified Foundations Associate credential and have completed a Computer Communications specialization on Coursera.</p>
+          <div class="about-edu">
+            <div class="edu-item">
+              <div class="edu-icon"><i class="fas fa-university"></i></div>
+              <div>
+                <strong>B.Tech – Computer Science &amp; Engineering</strong>
+                <span>Lovely Professional University, Phagwara · Aug 2023–Present · CGPA: 6.8</span>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+              <div>
+                <strong>Intermediate (MPC)</strong>
+                <span>Aditya Junior College, Kakinada · Apr 2021–May 2023 · 60%</span>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-icon"><i class="fas fa-school"></i></div>
+              <div>
+                <strong>Matriculation</strong>
+                <span>Bhashyam High School, Kakinada · Apr 2020–Mar 2021 · 100%</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Let's Connect <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills-section section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Technical Skills</span>
+        <h2 class="section-title">My Toolkit</h2>
+      </div>
+      <!-- Row 1: Languages + Frameworks -->
+      <div class="skills-row reveal">
+        <div class="skill-category">
+          <h3 class="category-title"><i class="fas fa-code"></i> Languages</h3>
+          <div class="skills-grid">
+            <div class="skill-card"><div class="skill-icon java"><i class="fab fa-java"></i></div><span>Java</span></div>
+            <div class="skill-card"><div class="skill-icon js"><i class="fab fa-js-square"></i></div><span>JavaScript</span></div>
+            <div class="skill-card"><div class="skill-icon php"><i class="fab fa-php"></i></div><span>PHP</span></div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="category-title"><i class="fas fa-layer-group"></i> Frameworks</h3>
+          <div class="skills-grid">
+            <div class="skill-card"><div class="skill-icon react"><i class="fab fa-react"></i></div><span>React</span></div>
+            <div class="skill-card"><div class="skill-icon spring"><i class="fas fa-leaf"></i></div><span>Spring Boot</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Row 2: Tools + Soft Skills -->
+      <div class="skills-row reveal">
+        <div class="skill-category">
+          <h3 class="category-title"><i class="fas fa-tools"></i> Tools &amp; Databases</h3>
+          <div class="skills-grid">
+            <div class="skill-card"><div class="skill-icon mysql"><i class="fas fa-database"></i></div><span>MySQL</span></div>
+            <div class="skill-card"><div class="skill-icon mongo"><i class="fas fa-leaf"></i></div><span>MongoDB</span></div>
+            <div class="skill-card"><div class="skill-icon git"><i class="fab fa-git-alt"></i></div><span>Git</span></div>
+            <div class="skill-card"><div class="skill-icon github"><i class="fab fa-github"></i></div><span>GitHub</span></div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="category-title"><i class="fas fa-heart"></i> Soft Skills</h3>
+          <div class="skills-grid">
+            <div class="skill-card"><div class="skill-icon soft"><i class="fas fa-bolt"></i></div><span>Adaptability</span></div>
+            <div class="skill-card"><div class="skill-icon soft"><i class="fas fa-handshake"></i></div><span>Conflict Resolution</span></div>
+            <div class="skill-card"><div class="skill-icon soft"><i class="fas fa-clock"></i></div><span>Time Management</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING -->
+  <section class="training-section section" id="training">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Work Experience</span>
+        <h2 class="section-title">Training</h2>
+      </div>
+      <div class="training-card reveal">
+        <div class="training-top-stripe"></div>
+        <div class="training-header">
+          <div class="training-logo"><i class="fas fa-laptop-code"></i></div>
+          <div class="training-meta">
+            <h3>Summer Training – Front-End Web Development</h3>
+            <span class="training-org">Gokboru Tech Pvt. Ltd.</span>
+          </div>
+          <span class="training-date">Jun 2025 – Jul 2025</span>
+        </div>
+        <div class="training-cert-wrap">
+          <img src="gokborutech certificate preview.jpeg" alt="Gokboru Training Certificate" class="training-cert-img"/>
+        </div>
+        <ul class="training-points">
+          <li><i class="fas fa-check-circle"></i> Developed 10+ responsive web pages using reusable UI components, reducing load time by 30%</li>
+          <li><i class="fas fa-check-circle"></i> Applied client-side form validation to minimise input errors and improve user experience</li>
+          <li><i class="fas fa-check-circle"></i> Built interactive navigation menus and optimised layouts with media queries for mobile compatibility</li>
+          <li><i class="fas fa-check-circle"></i> Worked with version control via Git and GitHub throughout the training period</li>
+        </ul>
+        <div class="training-tech">
+          <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">React</span><span class="tech-tag">Git</span><span class="tech-tag">GitHub</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects-section section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I've Built</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-img-wrap">
+            <img src="Fleet mangement project.jpeg" alt="Fleet Management System" class="project-img"/>
+            <div class="project-overlay">
+              <a href="https://fleet-frontend-8se3.vercel.app/" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-period">Nov 2025 – Dec 2025</span>
+              <span class="project-type">Full-Stack</span>
+            </div>
+            <h3 class="project-title">Fleet Management System</h3>
+            <p class="project-desc">A web-based logistics platform to track vehicles, drivers, and trips — featuring real-time vehicle status, fuel monitoring, and a responsive dashboard built with Tailwind CSS.</p>
+            <div class="project-tags">
+              <span>React</span><span>Node.js</span><span>MongoDB</span><span>Tailwind CSS</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-img-wrap">
+            <img src="conference management project.jpeg" alt="Conference Management System" class="project-img"/>
+            <div class="project-overlay">
+              <a href="https://conference.lovestoblog.com/Home.php" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-period">Jan 2025 – May 2025</span>
+              <span class="project-type">Web App</span>
+            </div>
+            <h3 class="project-title">Conference Management System</h3>
+            <p class="project-desc">A full conference platform handling 100+ attendee registrations, session scheduling, dynamic agenda filtering, and digital entry pass generation via local storage.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS — Oracle + NPTEL featured -->
+  <section class="certs-section section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Featured Credentials</span>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+      <div class="certs-featured">
+
+        <div class="cert-featured-card oracle-card reveal">
+          <div class="cert-featured-img-wrap">
+            <img src="oracle certification preview.jpeg" alt="Oracle Certificate" class="cert-featured-img"/>
+          </div>
+          <div class="cert-featured-body">
+            <div class="cert-featured-top">
+              <span class="cert-featured-issuer oracle"><i class="fas fa-database"></i> Oracle University</span>
+              <span class="cert-featured-date">Mar 2026</span>
+            </div>
+            <h3 class="cert-featured-title">Oracle Data Platform 2025</h3>
+            <p class="cert-featured-sub">Certified Foundations Associate</p>
+            <p class="cert-featured-desc">Recognised by Oracle Corporation as Oracle Certified — covering data platform fundamentals, cloud infrastructure, and database concepts.</p>
+            <div class="cert-featured-meta">
+              <span class="cert-meta-tag"><i class="fas fa-hashtag"></i> 103426297OCI25DCFA</span>
+              <span class="cert-meta-tag verified"><i class="fas fa-check-circle"></i> Verified</span>
+            </div>
+            <a href="https://drive.google.com/file/d/1VAhIuxfRIPzpxy0WNAjy5RDYxEHp2fxw/view?usp=drivesdk" target="_blank" class="cert-verify-btn">
+              <i class="fas fa-external-link-alt"></i> View Certificate
+            </a>
+          </div>
+        </div>
+
+        <div class="cert-featured-card nptel-card reveal">
+          <div class="cert-featured-img-wrap">
+            <img src="nptel certification.jpeg" alt="NPTEL Certificate" class="cert-featured-img"/>
+          </div>
+          <div class="cert-featured-body">
+            <div class="cert-featured-top">
+              <span class="cert-featured-issuer nptel"><i class="fas fa-graduation-cap"></i> NPTEL – IIT Kharagpur</span>
+              <span class="cert-featured-date">Jan–Apr 2025</span>
+            </div>
+            <h3 class="cert-featured-title">Cloud Computing</h3>
+            <p class="cert-featured-sub">Elite Certification · Swayam · Skill India</p>
+            <p class="cert-featured-desc">12-week course on cloud architecture, deployment models, and services. Achieved a perfect 25/25 on all online assignments. Funded by MoE, Govt. of India.</p>
+            <div class="cert-featured-meta">
+              <span class="cert-meta-tag"><i class="fas fa-star"></i> Elite Badge</span>
+              <span class="cert-meta-tag"><i class="fas fa-tasks"></i> 25/25 Assignments</span>
+              <span class="cert-meta-tag verified"><i class="fas fa-check-circle"></i> Govt. of India</span>
+            </div>
+            <a href="https://drive.google.com/file/d/1nZCt82K31WF6UHprWRrrnhkaQIptrVY9/view?usp=drivesdk" target="_blank" class="cert-verify-btn">
+              <i class="fas fa-external-link-alt"></i> View Certificate
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES — Other 4 -->
+  <section class="other-certs-section section" id="certificates">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Course Completions</span>
+        <h2 class="section-title">Certificates</h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card reveal">
+          <div class="cert-image-wrap">
+            <img src="computer networks certificate.jpeg" alt="Computer Communications" class="cert-img"/>
+            <div class="cert-badge"><i class="fas fa-award"></i></div>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer coursera">Coursera – Univ. of Colorado</span>
+            <h4>Computer Communications</h4>
+            <p>4-Course Specialization</p>
+            <span class="cert-date">Oct 2024</span>
+            <a href="https://drive.google.com/file/d/1L9UaoAOgMyVQuuuba_dZ4kuGEQ_WvPw2/view?usp=drivesdk" target="_blank" class="cert-link-btn">
+              <i class="fas fa-external-link-alt"></i> View
+            </a>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-image-wrap">
+            <img src="tcp ip certificate.jpeg" alt="TCP/IP Certificate" class="cert-img"/>
+            <div class="cert-badge"><i class="fas fa-award"></i></div>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer coursera">Coursera – Univ. of Colorado</span>
+            <h4>TCP/IP and Advanced Topics</h4>
+            <p>Course Certificate</p>
+            <span class="cert-date">Oct 2024</span>
+            <a href="https://drive.google.com/file/d/1sjK0ee8iaLIE89h7JjCsdlOLbQr2yvV1/view?usp=drivesdk" target="_blank" class="cert-link-btn">
+              <i class="fas fa-external-link-alt"></i> View
+            </a>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-image-wrap">
+            <img src="freecodecamp certificate.jpeg" alt="FreeCodeCamp Certificate" class="cert-img"/>
+            <div class="cert-badge"><i class="fas fa-award"></i></div>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer fcc">freeCodeCamp</span>
+            <h4>Responsive Web Design</h4>
+            <p>Developer Certification · ~300 hrs</p>
+            <span class="cert-date">Oct 2023</span>
+            <a href="https://drive.google.com/file/d/18Tv8bOTqk3dgaoErBtCc1HjrONNTMwgI/view?usp=drivesdk" target="_blank" class="cert-link-btn">
+              <i class="fas fa-external-link-alt"></i> View
+            </a>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-image-wrap">
+            <img src="gokborutech certificate preview.jpeg" alt="Gokboru Tech Certificate" class="cert-img"/>
+            <div class="cert-badge"><i class="fas fa-award"></i></div>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer gokboru">Gokboru Tech Pvt. Ltd.</span>
+            <h4>Front-End Web Development</h4>
+            <p>6-week Intensive Training</p>
+            <span class="cert-date">Jun–Jul 2025</span>
+            <a href="https://drive.google.com/file/d/1LIC3J4-y2rz_6ulTzopOeZs_pnOAXSmZ/view?usp=drivesdk" target="_blank" class="cert-link-btn">
+              <i class="fas fa-external-link-alt"></i> View
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="achievements-section section" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Community Service</span>
+        <h2 class="section-title">Achievements</h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal">
+          <div class="ach-icon"><i class="fas fa-hands-helping"></i></div>
+          <div class="ach-content">
+            <span class="ach-date">Aug 2024</span>
+            <h3>Volunteered at Old-Age Home</h3>
+            <p>Assisted elderly residents with daily activities, healthcare support, and companionship through an NGO. Coordinated volunteers and helped organise community service programs to improve resident well-being.</p>
+          </div>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="ach-icon"><i class="fas fa-heart"></i></div>
+          <div class="ach-content">
+            <span class="ach-date">Jul 2024</span>
+            <h3>CareClub Foundation</h3>
+            <p>Organised food donation drives distributing meals and essential supplies to 50+ underprivileged families. Supported planning and logistics of outreach programs, increasing community participation and impact.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Let's Talk</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="contact-intro">Open to internships, collaborations, or just a chat about tech. Drop a message and I'll get back to you soon.</p>
+          <div class="contact-items">
+            <a href="mailto:abhinavin123@gmail.com" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div><span class="contact-label">Email</span><span class="contact-value">abhinavin123@gmail.com</span></div>
+            </a>
+            <a href="tel:+919063156156" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div><span class="contact-label">Phone</span><span class="contact-value">+91 9063156156</span></div>
+            </a>
+            <a href="https://www.linkedin.com/in/abhinavin" target="_blank" class="contact-item">
+              <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+              <div><span class="contact-label">LinkedIn</span><span class="contact-value">linkedin.com/in/abhinavin</span></div>
+            </a>
+            <a href="https://github.com/Abhinavin9" target="_blank" class="contact-item">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div><span class="contact-label">GitHub</span><span class="contact-value">github.com/Abhinavin9</span></div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-field">
+            <label class="field-label">Your Name</label>
+            <input type="text" id="fname" placeholder="e.g. Rahul Sharma" required/>
+          </div>
+          <div class="form-field">
+            <label class="field-label">Email Address</label>
+            <input type="email" id="femail" placeholder="e.g. rahul@gmail.com" required/>
+          </div>
+          <div class="form-field">
+            <label class="field-label">Subject</label>
+            <input type="text" id="fsubject" placeholder="e.g. Internship Opportunity"/>
+          </div>
+          <div class="form-field">
+            <label class="field-label">Message</label>
+            <textarea id="fmessage" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message <i class="fas fa-paper-plane"></i></button>
+          <div class="form-success" id="formSuccess"><i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-name">Abhinavin Koripella</p>
+        <p class="footer-text">B.Tech CSE · Lovely Professional University · 2026</p>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/abhinavin" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/Abhinavin9"         target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:abhinavin123@gmail.com"                         title="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
